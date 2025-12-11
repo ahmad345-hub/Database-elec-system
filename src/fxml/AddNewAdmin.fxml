@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AddNewAdminController">
+   <children>
+      <HBox>
+         <children>
+            <Label text="Add New Admin">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Label>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="5.0" top="15.0" />
+         </padding>
+      </HBox>
+      <HBox>
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Admin ID:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="idTextField" promptText="Admin ID" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="First Name:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="fnameTextField" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox prefHeight="1.0" prefWidth="349.0" />
+      <HBox>
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Middle Name:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="mnameTextField" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Last Name:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="lnameTextField" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox layoutX="10.0" layoutY="70.0">
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Password:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="passwordTextField" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Role:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox />
+                  <ComboBox fx:id="roleComboBox" prefHeight="26.0" prefWidth="151.0" />
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox layoutX="10.0" layoutY="122.0">
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Email:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="emailTextField" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Phone Number:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="phoneTextField" stylesheets="@../../../../textfiled.css" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="5.0" top="5.0" />
+         </padding>
+      </HBox>
+      <FlowPane hgap="20.0" prefHeight="40.0" prefWidth="349.0">
+         <children>
+            <Button fx:id="addBtn" mnemonicParsing="false" onAction="#submitButtonPressed" styleClass="add_btn" text="Submit" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+               <stylesheets>
+                  <URL value="@../../../../../css/style.css" />
+                  <URL value="@../../../../button.css" />
+               </stylesheets>
+            </Button>
+            <Button fx:id="cancelBtn" cancelButton="true" mnemonicParsing="false" onAction="#cancelButtonPressed" prefHeight="29.0" prefWidth="70.0" styleClass="add_btn" stylesheets="@../../../../../css/style.css" text="Cancel" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Button>
+         </children>
+         <padding>
+            <Insets left="15.0" />
+         </padding>
+      </FlowPane>
+   </children>
+   <effect>
+      <DropShadow color="#0000007e" height="11.12" radius="5.06" width="11.12" />
+   </effect>
+</VBox>

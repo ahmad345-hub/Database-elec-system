@@ -1,0 +1,104 @@
+INSERT INTO person ("ID", "First Name", "Middle Name", "Last Name", "Address", "Phone Number", "Email", "Gender", "Birth Date") 
+VALUES (1, 'John', 'A', 'Doe', 'New York 5th Avenue 101' , 123456789, 'johndoe@example.com', 'M', '1985-01-15');
+
+INSERT INTO person ("ID", "First Name", "Middle Name", "Last Name", "Address", "Phone Number", "Email", "Gender", "Birth Date") 
+VALUES (2, 'Jane', 'B', 'Smith', 'Los Angeles Sunset Blvd 202', 234567890, 'janesmith@example.com', 'F', '1990-05-10');
+
+INSERT INTO person ("ID", "First Name", "Middle Name", "Last Name", "Address", "Phone Number", "Email", "Gender", "Birth Date") 
+VALUES (3, 'Alice', 'C', 'Johnson', 'Chicago Lake Shore Dr 303', 345678901, 'alicej@example.com', 'F', '1988-08-25');
+
+INSERT INTO person ("ID", "First Name", "Middle Name", "Last Name", "Address", "Phone Number", "Email", "Gender", "Birth Date") 
+VALUES (4, 'Bob', 'D', 'Brown', 'Houston Main St 404', 456789012, 'bobbrown@example.com', 'M', '1983-12-20');
+
+INSERT INTO person ("ID", "First Name", "Middle Name", "Last Name", "Address", "Phone Number", "Email", "Gender", "Birth Date") 
+VALUES (5, 'Eve', 'E', 'Davis', 'Phoenix Camelback Rd 505', 567890123, 'eved@example.com', 'F', '1995-11-30');
+
+INSERT INTO subscription ("Subscription ID", "Registration Date", "Subscription Type", "Subscription Status", "Location", "Person ID", "Tariff ID") 
+VALUES (1, '2022-01-01', 'prepayment', 'active','New York - 5th Avenue', 1, 1);
+
+INSERT INTO subscription ("Subscription ID", "Registration Date", "Subscription Type", "Subscription Status", "Location", "Person ID", "Tariff ID") 
+VALUES (2, '2022-02-15', 'billing', 'inactive', 'Los Angeles - Sunset Blvd', 2, 2);
+
+INSERT INTO subscription ("Subscription ID", "Registration Date", "Subscription Type", "Subscription Status", "Location", "Person ID", "Tariff ID") 
+VALUES (3, '2023-03-20', 'prepayment', 'active','Chicago - Lake Shore Dr', 3, 1);
+
+INSERT INTO subscription ("Subscription ID", "Registration Date", "Subscription Type", "Subscription Status", "Location", "Person ID", "Tariff ID") 
+VALUES (4, '2021-07-05', 'billing', 'inactive', 'Houston - Main St', 4, 3);
+
+INSERT INTO subscription ("Subscription ID", "Registration Date", "Subscription Type", "Subscription Status", "Location", "Person ID", "Tariff ID") 
+VALUES (5, '2023-06-30', 'prepayment', 'active','Phoenix - Camelback Rd', 5, 1);
+
+INSERT INTO bill ("Bill ID", "Bill Date","Due Date", "Total Amount", "Remaining Debt", "Units Consumed", "Status", "Subscription ID", "Meter ID") 
+VALUES (1, '2023-09-01','2023-10-01', 100.00, 0, 500, 'paid', 1, 1);
+
+INSERT INTO bill ("Bill ID", "Bill Date","Due Date", "Total Amount", "Remaining Debt", "Units Consumed", "Status", "Subscription ID", "Meter ID") 
+VALUES (2, '2023-10-01','2023-11-01', 200.00, 50, 1000, 'unpaid', 2, 2);
+
+INSERT INTO bill ("Bill ID", "Bill Date","Due Date", "Total Amount", "Remaining Debt", "Units Consumed", "Status", "Subscription ID", "Meter ID") 
+VALUES (3, '2023-08-15','2023-09-15', 150.00, 0, 750, 'paid', 3, 3);
+
+INSERT INTO bill ("Bill ID", "Bill Date","Due Date", "Total Amount", "Remaining Debt", "Units Consumed", "Status", "Subscription ID", "Meter ID") 
+VALUES (4, '2023-07-20','2023-08-20', 300.00, 100, 1500, 'unpaid', 4, 4);
+
+INSERT INTO bill ("Bill ID", "Bill Date","Due Date", "Total Amount", "Remaining Debt", "Units Consumed", "Status", "Subscription ID", "Meter ID") 
+VALUES (5, '2023-11-01','2023-12-01', 120.00, 20, 600, 'unpaid', 5, 5);
+
+INSERT INTO payment ("Payment ID", "Payment Date", "Payment Method","Amount Paid", "Bill ID") 
+VALUES (1, '2023-09-05', 'full', 100.00, 100.00, 1);
+
+INSERT INTO payment ("Payment ID", "Payment Date", "Payment Method", "Amount Paid", "Bill ID") 
+VALUES (2, '2023-10-10', 'partial', 150.00, 2);
+
+INSERT INTO payment ("Payment ID", "Payment Date", "Payment Method","Amount Paid", "Bill ID") 
+VALUES (3, '2023-08-20', 'full', 150.00, 3);
+
+INSERT INTO payment ("Payment ID", "Payment Date", "Payment Method","Amount Paid", "Bill ID") 
+VALUES (4, '2023-07-25', 'partial',200.00, 4);
+
+INSERT INTO payment ("Payment ID", "Payment Date", "Payment Method","Amount Paid", "Bill ID") 
+VALUES (5, '2023-11-05', 'partial',100.00, 5);
+
+INSERT INTO meters ("Meter ID", "Meter Type", "Previous Meter Reading","Current Meter Reading", "Status", "Subscription ID") 
+VALUES (1, 'Electric', 500,600, 'active', 1);
+
+INSERT INTO meters ("Meter ID", "Meter Type", "Previous Meter Reading","Current Meter Reading", "Status", "Subscription ID") 
+VALUES (2, 'Gas', 1000,2000, 'inactive', 2);
+
+INSERT INTO meters ("Meter ID", "Meter Type","Previous Meter Reading","Current Meter Reading", "Status", "Subscription ID") 
+VALUES (3, 'Water', 750,800, 'active', 3);
+
+INSERT INTO meters ("Meter ID", "Meter Type", "Previous Meter Reading","Current Meter Reading", "Status", "Subscription ID") 
+VALUES (4, 'Electric', 1500,2000, 'inactive', 4);
+
+INSERT INTO meters ("Meter ID", "Meter Type","Previous Meter Reading","Current Meter Reading", "Status", "Subscription ID") 
+VALUES (5, 'Gas', 600,700, 'active', 5);
+
+INSERT INTO tariffs ("Tariff ID", "Rate", "Connection Type") 
+VALUES (1, 0.10, 'residential');
+
+INSERT INTO tariffs ("Tariff ID", "Rate", "Connection Type") 
+VALUES (2, 0.15, 'commercial');
+
+INSERT INTO tariffs ("Tariff ID", "Rate", "Connection Type") 
+VALUES (3, 0.20, 'industrial');
+
+INSERT INTO tariffs ("Tariff ID", "Rate", "Connection Type") 
+VALUES (4, 0.12, 'residential');
+
+INSERT INTO tariffs ("Tariff ID", "Rate", "Connection Type") 
+VALUES (5, 0.18, 'commercial');
+
+INSERT INTO admin ("Admin ID", "First Name", "Middle Name", "Last Name", "Password", "Email", "Phone Number") 
+VALUES (1, 'Alice', 'J', 'Williams', 'password123', 'alice.williams@example.com', 123456789);
+
+INSERT INTO admin ("Admin ID", "First Name", "Middle Name", "Last Name", "Password", "Email", "Phone Number") 
+VALUES (2, 'Bob', 'K', 'Smith', 'securePass!56', 'bob.smith@example.com', 234567890);
+
+INSERT INTO admin ("Admin ID", "First Name", "Middle Name", "Last Name", "Password", "Email", "Phone Number") 
+VALUES (3, 'Clara', 'L', 'Brown', 'admin$2021', 'clara.brown@example.com', 345678901);
+
+INSERT INTO admin ("Admin ID", "First Name", "Middle Name", "Last Name", "Password", "Email", "Phone Number") 
+VALUES (4, 'David', 'M', 'Taylor', 'taylorAdmin98', 'david.taylor@example.com', 456789012);
+
+INSERT INTO admin ("Admin ID", "First Name", "Middle Name", "Last Name", "Password", "Email", "Phone Number") 
+VALUES (5, 'Eve', 'N', 'Johnson', 'eveSecure2022', 'eve.johnson@example.com', 567890123);

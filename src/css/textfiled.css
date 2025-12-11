@@ -1,0 +1,16 @@
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: lightgray;
+    -fx-border-width: 1.5;
+    -fx-padding: 12 16; /* زيادة المسافة الداخلية */
+    -fx-font-size: 16px; /* تكبير حجم الخط */
+    -fx-text-fill: #333;
+}
+
+.text-field:focused {
+    -fx-border-color: #0078D7;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(0, 120, 215, 0.3), 8, 0, 0, 4); /* زيادة تأثير الظل */
+}

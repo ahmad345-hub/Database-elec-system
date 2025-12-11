@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="mainLayout" spacing="10.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AboutController">
+   <children>
+      <VBox>
+         <children>
+            <HBox>
+               <children>
+                  <Label text="About Our Project" textFill="#0a97f5">
+                     <font>
+                        <Font name="Arial Bold" size="27.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+            </HBox>
+            <HBox>
+               <children>
+                  <Separator style="-fx-background-color: #0a97f5;" HBox.hgrow="ALWAYS" />
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+            </HBox>
+         </children>
+      </VBox>
+      <HBox>
+         <children>
+            <Label text="Our Electric Billing System project is designed to efficiently manage various aspects of electrical services. Here's a brief overview of the main interfaces :" textFill="#6e6d6d">
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+               <font>
+                  <Font name="Microsoft Sans Serif" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <VBox>
+         <children>
+            <HBox spacing="3.0">
+               <children>
+                  <Label text="●   Dashboard:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Provides an overview of key statistics and charts.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="10.0" spacing="3.0">
+               <children>
+                  <Label text="●   Subscribers:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Manage customer subscription and information.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="27.0" spacing="3.0">
+               <children>
+                  <Label text="●   Meters:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Track and manage electricity meters.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="44.0" spacing="3.0">
+               <children>
+                  <Label text="●   Bills:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Generate and manage customer bills.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="61.0" spacing="3.0">
+               <children>
+                  <Label text="●   Payments:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Process and record customer payments.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="78.0" spacing="3.0">
+               <children>
+                  <Label text="●   Tariffs:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Set and manage electricity pricing rates.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="95.0" spacing="3.0">
+               <children>
+                  <Label text="●   Admin:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Manage system administrators and their roles.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+            <HBox layoutX="40.0" layoutY="112.0" spacing="3.0">
+               <children>
+                  <Label text="●   Person:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label text="Maintain dettailed records of individuals in the system.">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="12.0" />
+                     </font></Label>
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="30.0" right="15.0" top="5.0" />
+         </padding>
+      </VBox>
+      <HBox>
+         <children>
+            <VBox style="-fx-background-radius: 20px;" HBox.hgrow="ALWAYS">
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+               <children>
+                  <ImageView fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/Brown%20Office%20Photo%20Work%20and%20Collaboration%20Corporate%20Canva%20Banner.png" />
+                     </image>
+                     <viewport>
+                        <Rectangle2D />
+                     </viewport>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets right="15.0" />
+         </padding>
+      </HBox>
+      <HBox>
+         <children>
+            <Label text="Our Team">
+               <font>
+                  <Font name="Microsoft Sans Serif" size="17.0" />
+               </font>
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="5.0" top="5.0" />
+               </padding>
+            </Label>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutX="10.0" layoutY="580.0" prefHeight="267.0" prefWidth="630.0">
+         <children>
+            <VBox>
+               <children>
+                  <HBox alignment="CENTER" spacing="200.0" styleClass="avatar">
+                     <children>
+                        <VBox alignment="CENTER" prefHeight="137.0" prefWidth="169.0" spacing="10.0">
+                           <children>
+                              <ImageView fitHeight="211.0" fitWidth="145.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../img/b0393b9a-172b-40dc-8db4-5bddab07e97d.jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label text="Ameer Abo Shams" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                              <Label layoutX="51.0" layoutY="120.0" text="Computer Engineering Student" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                              <Label layoutX="26.0" layoutY="147.0" text="Student ID: 12217464" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                              <Label layoutX="43.0" layoutY="174.0" text="Email: s12217464@stu.najah.edu" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER" layoutX="10.0" layoutY="10.0" spacing="10.0">
+                           <children>
+                              <ImageView fitHeight="208.0" fitWidth="184.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../img/male-avatar-image-in-the-circle_9588978%20(2).jpg" />
+                                 </image>
+                              </ImageView>
+                              <Label text="Souad Quzmar" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                              <Label layoutX="51.0" layoutY="120.0" text="Computer Engineering Student" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                              <Label layoutX="26.0" layoutY="147.0" text="Student ID: 12217753" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                              <Label layoutX="43.0" layoutY="174.0" text="Email: s12217753@stu.najah.edu" textFill="#6e6d6d">
+                                 <font>
+                                    <Font name="Microsoft Sans Serif" size="12.0" />
+                                 </font></Label>
+                           </children>
+                        </VBox>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets right="15.0" />
+         </padding>
+      </HBox>
+      <HBox>
+         <children>
+            <Label text="&quot;We did not claim from the beginning that our project would be the best, but we traied to make it distinctive in the eyes of everyone who saw it. &quot;" textFill="#6e6d6d">
+               <font>
+                  <Font name="Microsoft Sans Serif" size="12.0" />
+               </font></Label>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox layoutX="10.0" layoutY="565.0">
+         <children>
+            <Label text="All of this is due to the efforts of the course teacher,  Dr Sufyan Samara. Many Thanks to him.">
+               <font>
+                  <Font name="Microsoft Sans Serif" size="12.0" />
+               </font>
+            </Label>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+   </children>
+</VBox>

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.3.final using JasperReports Library version 6.21.3-4a3078d20785ebe464f18037d738d12fc98c13cf  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Coffee_Landscape" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="df013db5-f76e-44d3-b0df-bcbc46d93160">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="DataAdapter.jrdax"/>
+	<style name="Title" fontName="Times New Roman" fontSize="50" isBold="true"/>
+	<style name="SubTitle" forecolor="#736343" fontName="Arial" fontSize="18"/>
+	<style name="Column header" forecolor="#666666" fontName="Arial" fontSize="12" isBold="true"/>
+	<style name="Detail" fontName="Arial" fontSize="12"/>
+	<style name="Row" mode="Transparent">
+		<conditionalStyle>
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+			<style backcolor="#E6DAC3"/>
+		</conditionalStyle>
+	</style>
+	<queryString language="SQL">
+		<![CDATA[SELECT 
+    "Payment Method",
+    COUNT(*) AS total_payments,
+    SUM("Paid Amount") AS total_paid_amount,
+    AVG("Paid Amount") AS average_paid_amount,
+    MIN("Paid Amount") AS minimum_paid_amount,
+    MAX("Paid Amount") AS maximum_paid_amount,
+    STDDEV("Paid Amount") AS paid_amount_stddev
+FROM 
+    payment
+GROUP BY 
+    "Payment Method"
+ORDER BY 
+    total_paid_amount DESC;]]>
+	</queryString>
+	<field name="Payment Method" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="Payment Method"/>
+		<property name="com.jaspersoft.studio.field.label" value="Payment Method"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="payment"/>
+	</field>
+	<field name="total_payments" class="java.lang.Long">
+		<property name="com.jaspersoft.studio.field.name" value="total_payments"/>
+		<property name="com.jaspersoft.studio.field.label" value="total_payments"/>
+	</field>
+	<field name="total_paid_amount" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="total_paid_amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="total_paid_amount"/>
+	</field>
+	<field name="average_paid_amount" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="average_paid_amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="average_paid_amount"/>
+	</field>
+	<field name="minimum_paid_amount" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="minimum_paid_amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="minimum_paid_amount"/>
+	</field>
+	<field name="maximum_paid_amount" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="maximum_paid_amount"/>
+		<property name="com.jaspersoft.studio.field.label" value="maximum_paid_amount"/>
+	</field>
+	<field name="paid_amount_stddev" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="paid_amount_stddev"/>
+		<property name="com.jaspersoft.studio.field.label" value="paid_amount_stddev"/>
+	</field>
+	<group name="Group1">
+		<groupExpression><![CDATA[$F{Payment Method}]]></groupExpression>
+		<groupHeader>
+			<band height="37">
+				<frame>
+					<reportElement mode="Opaque" x="-21" y="7" width="843" height="24" forecolor="#B89F7D" backcolor="#F2EBDF" uuid="ff649bda-bbd1-4c2d-bd67-21f69ad64bbf"/>
+					<rectangle>
+						<reportElement mode="Opaque" x="21" y="0" width="36" height="24" backcolor="#736343" uuid="a7ae31ce-9474-4e4b-9627-eb9152ff7b80"/>
+						<graphicElement>
+							<pen lineWidth="0.0"/>
+						</graphicElement>
+					</rectangle>
+					<textField>
+						<reportElement style="SubTitle" x="68" y="0" width="755" height="24" forecolor="#736343" uuid="b5a25815-f4ed-4382-9712-d113dc519d4e"/>
+						<textElement>
+							<font isBold="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{Payment Method}]]></textFieldExpression>
+					</textField>
+				</frame>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band height="6"/>
+		</groupFooter>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="136" splitType="Stretch">
+			<staticText>
+				<reportElement style="Title" x="172" y="0" width="508" height="62" uuid="bc1ce1da-8232-46ea-be55-cec4abb986dd"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[Payment Statistics]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="16" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="15" width="802" height="1" uuid="e9d2002a-c8ee-4649-a258-640dad29110c"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+			<staticText>
+				<reportElement style="Column header" x="0" y="0" width="133" height="15" forecolor="#736343" uuid="09885ad1-ecd4-432d-9296-eb088ecfd639">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a597a861-b40d-4b06-88bc-d4ebb8861db0"/>
+				</reportElement>
+				<text><![CDATA[total_payments]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="133" y="0" width="133" height="15" forecolor="#736343" uuid="429297f9-774b-47f7-905f-3d4648649e0a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="401edeb9-c646-4de4-8762-d21d7aa84ac8"/>
+				</reportElement>
+				<text><![CDATA[total_paid_amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="266" y="0" width="133" height="15" forecolor="#736343" uuid="49091d00-dfa5-481f-8db5-c897b3e33595">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="de128ad7-d1f0-473c-abfe-3c57e9f29ec2"/>
+				</reportElement>
+				<text><![CDATA[average_paid_amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="399" y="0" width="133" height="15" forecolor="#736343" uuid="842f66a0-f46e-4a8a-a279-a9cee2c19e66">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="cf6be104-24aa-4d70-b061-b43728daeee2"/>
+				</reportElement>
+				<text><![CDATA[minimum_paid_amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="532" y="0" width="133" height="15" forecolor="#736343" uuid="b476f872-3c44-455b-aaf5-2d005f95906e">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e4c7dc7a-916f-4a24-9c9b-5d50d396589a"/>
+				</reportElement>
+				<text><![CDATA[maximum_paid_amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="665" y="0" width="133" height="15" forecolor="#736343" uuid="4e4b08a6-7dd3-4817-91df-ce67e5c922a6">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="29cce839-cf3d-4dba-b079-b2aa49cbfece"/>
+				</reportElement>
+				<text><![CDATA[paid_amount_stddev]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="15" splitType="Stretch">
+			<frame>
+				<reportElement style="Row" mode="Opaque" x="0" y="0" width="802" height="15" uuid="fa7cec56-4ec1-48e6-a26e-7266a995d174"/>
+				<textField textAdjust="StretchHeight">
+					<reportElement style="Detail" x="0" y="0" width="133" height="15" uuid="cebf4b37-c859-4c0b-a767-ca734ecde5ad">
+						<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a597a861-b40d-4b06-88bc-d4ebb8861db0"/>
+					</reportElement>
+					<textFieldExpression><![CDATA[$F{total_payments}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight">
+					<reportElement style="Detail" x="133" y="0" width="133" height="15" uuid="ad8a73a0-4430-4cbc-a693-c89ca6c9be5c">
+						<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="401edeb9-c646-4de4-8762-d21d7aa84ac8"/>
+					</reportElement>
+					<textFieldExpression><![CDATA[$F{total_paid_amount}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight">
+					<reportElement style="Detail" x="266" y="0" width="133" height="15" uuid="3859986d-7f82-412d-803a-ee6d860528df">
+						<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="de128ad7-d1f0-473c-abfe-3c57e9f29ec2"/>
+					</reportElement>
+					<textFieldExpression><![CDATA[$F{average_paid_amount}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight">
+					<reportElement style="Detail" x="399" y="0" width="133" height="15" uuid="aad43e47-5791-4163-927a-60fe7da4841b">
+						<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="cf6be104-24aa-4d70-b061-b43728daeee2"/>
+					</reportElement>
+					<textFieldExpression><![CDATA[$F{minimum_paid_amount}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight">
+					<reportElement style="Detail" x="532" y="0" width="133" height="15" uuid="807b0ee6-6105-46fd-a093-f055de0456db">
+						<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e4c7dc7a-916f-4a24-9c9b-5d50d396589a"/>
+					</reportElement>
+					<textFieldExpression><![CDATA[$F{maximum_paid_amount}]]></textFieldExpression>
+				</textField>
+				<textField textAdjust="StretchHeight">
+					<reportElement style="Detail" x="665" y="0" width="133" height="15" uuid="15150b0f-1dc4-4ad5-82ee-e864c484fc83">
+						<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="29cce839-cf3d-4dba-b079-b2aa49cbfece"/>
+					</reportElement>
+					<textFieldExpression><![CDATA[$F{paid_amount_stddev}]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="6" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="3" width="802" height="1" uuid="fa5e88d5-a011-4e32-8f12-ce923f903111"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="25" splitType="Stretch">
+			<frame>
+				<reportElement mode="Opaque" x="-21" y="1" width="843" height="24" forecolor="#D0B48E" backcolor="#F2EBDF" uuid="5d8169bd-4a75-48c8-8a68-6d3ad5ba9402"/>
+				<textField evaluationTime="Report">
+					<reportElement style="Column header" x="783" y="1" width="40" height="20" forecolor="#736343" uuid="e5e27efa-b599-499b-9ca3-848cb511cb7b"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement style="Column header" x="703" y="1" width="80" height="20" forecolor="#736343" uuid="18cfe1ca-f7d6-48b0-9827-28578b42a5e0"/>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+				</textField>
+				<textField pattern="EEEEE dd MMMMM yyyy">
+					<reportElement style="Column header" x="22" y="1" width="197" height="20" forecolor="#736343" uuid="fbce24bb-3cb1-44a3-8eec-8c067ddbe5b5"/>
+					<textElement verticalAlignment="Middle">
+						<font size="10" isBold="false"/>
+					</textElement>
+					<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+				</textField>
+			</frame>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

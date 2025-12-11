@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="DashboardProject.jnlp">
+  <information>
+    <title>DashboardProject</title>
+    <vendor>star</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="DashboardProject.jar" size="2932201" download="eager" />
+    <jar href="lib\com-jaspersoft-ireport-jasperserver.jar" size="1344945" download="eager" />
+    <jar href="lib\commons-beanutils-1.9.4.jar" size="246918" download="eager" />
+    <jar href="lib\commons-collections4-4.0.jar" size="610259" download="eager" />
+    <jar href="lib\commons-digester-2.1.jar" size="196768" download="eager" />
+    <jar href="lib\commons-digester3-3.2.jar" size="241614" download="eager" />
+    <jar href="lib\commons-logging-1.3.4.jar" size="73721" download="eager" />
+    <jar href="lib\fontawesomefx-8.9.jar" size="571068" download="eager" />
+    <jar href="lib\fontawesomefx-glyphsbrowser-all-1.0.jar" size="1662483" download="eager" />
+    <jar href="lib\itext-2.1.7.jar" size="1130070" download="eager" />
+    <jar href="lib\jasperreports-6.21.3.jar" size="5774637" download="eager" />
+    <jar href="lib\jasperreports-7.0.0.jar" size="3683825" download="eager" />
+    <jar href="lib\jasperreports-7.0.1.jar" size="3729777" download="eager" />
+    <jar href="lib\jfoenix-8.0.1.jar" size="2405715" download="eager" />
+    <jar href="lib\jrt-fs.jar" size="109443" download="eager" />
+    <jar href="lib\js_activation-1.1.jar" size="55932" download="eager" />
+    <jar href="lib\js_axis-1.4patched.jar" size="1601478" download="eager" />
+    <jar href="lib\js_commons-codec-1.3.jar" size="46725" download="eager" />
+    <jar href="lib\js_commons-discovery-0.2.jar" size="71442" download="eager" />
+    <jar href="lib\js_commons-httpclient-3.1.jar" size="305001" download="eager" />
+    <jar href="lib\js_jasperserver-common-ws-3.5.0.jar" size="56829" download="eager" />
+    <jar href="lib\js_jaxrpc.jar" size="31191" download="eager" />
+    <jar href="lib\js_mail-1.4.jar" size="356519" download="eager" />
+    <jar href="lib\js_saaj-api-1.3.jar" size="18817" download="eager" />
+    <jar href="lib\js_wsdl4j-1.5.1.jar" size="126771" download="eager" />
+    <jar href="lib\log4j-core-2.19.0.jar" size="1864386" download="eager" />
+    <jar href="lib\mysql-connector-java-5.1.42-bin.jar" size="996444" download="eager" />
+    <jar href="lib\postgresql-42.7.4.jar" size="1086687" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="com.javafx.main.NoJavaFXFallback"  name="DashboardProject" >
+    <param name="requiredFXVersion" value="8.0+"/>
+  </applet-desc>
+  <jfx:javafx-desc  width="800" height="600" main-class="dashboardproject.DashboardProject"  name="DashboardProject" />
+  <update check="always"/>
+</jnlp>

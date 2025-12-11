@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="20.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+   <children>
+      <VBox>
+         <children>
+            <HBox>
+               <children>
+                  <Label text="Dashboard" textFill="#0a97f5">
+                     <font>
+                        <Font name="System Bold" size="27.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+            </HBox>
+            <HBox>
+               <children>
+                  <Separator style="-fx-background-color: #0a97f5;" HBox.hgrow="ALWAYS" />
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+            </HBox>
+         </children>
+      </VBox>
+      <HBox spacing="2.0">
+         <children>
+            <VBox alignment="CENTER" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 10px;" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Total Subscriptions">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="totalsubscriptions" layoutX="10.0" layoutY="10.0" textFill="#0a97f5">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+               </padding>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+               <effect>
+                  <DropShadow color="#d1d1d1" height="11.11" radius="5.057499999999999" width="11.12" />
+               </effect>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="25.0" layoutY="15.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 10px;" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Total Revenue">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="totalRevenue" layoutX="10.0" layoutY="10.0" textFill="#0a97f5">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+               </padding>
+               <effect>
+                  <DropShadow color="#d1d1d1" height="11.11" radius="5.057499999999999" width="11.12" />
+               </effect>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="25.0" layoutY="15.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 10px;" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Pending Bills">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="pendingBills" layoutX="10.0" layoutY="10.0" textFill="#0a97f5">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+               </padding>
+               <effect>
+                  <DropShadow color="#d1d1d1" height="11.11" radius="5.057499999999999" width="11.12" />
+               </effect>
+            </VBox>
+            <VBox alignment="CENTER" layoutX="25.0" layoutY="15.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 10px;" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Active Meters">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="activeMeters" layoutX="10.0" layoutY="10.0" textFill="#0a97f5">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+               </padding>
+               <effect>
+                  <DropShadow color="#d1d1d1" height="11.11" radius="5.057499999999999" width="11.12" />
+               </effect>
+            </VBox>
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <VBox VBox.vgrow="ALWAYS">
+         <children>
+            <HBox spacing="10.0">
+               <children>
+                  <HBox style="-fx-background-color: white;" HBox.hgrow="ALWAYS">
+                     <children>
+                        <LineChart fx:id="revenueChart" legendSide="TOP" stylesheets="@../css/greenChartStyle.css">
+                          <xAxis>
+                            <CategoryAxis gapStartAndEnd="false" side="BOTTOM" startMargin="0.0" />
+                          </xAxis>
+                          <yAxis>
+                            <NumberAxis side="LEFT" tickLabelGap="5.0" upperBound="10000.0" />
+                          </yAxis>
+                        </LineChart>
+                     </children>
+                     <effect>
+                        <DropShadow color="#d3cfcf" height="11.11" radius="5.057499999999999" width="11.12" />
+                     </effect>
+                     <padding>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox style="-fx-background-color: white;" HBox.hgrow="ALWAYS">
+                     <children>
+                        <BarChart fx:id="subscribersChart" barGap="2.0" legendSide="TOP" stylesheets="@../css/greenChartStyle.css">
+                          <xAxis>
+                            <CategoryAxis side="BOTTOM" startMargin="0.0" />
+                          </xAxis>
+                          <yAxis>
+                            <NumberAxis side="LEFT" />
+                          </yAxis>
+                        </BarChart>
+                     </children>
+                     <padding>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </padding>
+                     <effect>
+                        <DropShadow color="#d3cfcf" height="11.12" radius="5.057499999999999" width="11.11" />
+                     </effect>
+                  </HBox>
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets left="15.0" right="15.0" />
+         </padding>
+      </VBox>
+      <VBox VBox.vgrow="ALWAYS">
+         <children>
+            <HBox spacing="10.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <HBox style="-fx-background-color: white;" HBox.hgrow="ALWAYS">
+                     <children>
+                        <LineChart fx:id="energyChart" legendSide="TOP" stylesheets="@../css/redChartStyle.css">
+                           <xAxis>
+                              <CategoryAxis gapStartAndEnd="false" side="BOTTOM" startMargin="0.0" />
+                           </xAxis>
+                           <yAxis>
+                              <NumberAxis side="LEFT" />
+                           </yAxis>
+                        </LineChart>
+                     </children>
+                     <effect>
+                        <DropShadow color="#d3cfcf" height="11.12" radius="5.06" width="11.12" />
+                     </effect>
+                     <padding>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox style="-fx-background-color: white;" HBox.hgrow="ALWAYS">
+                     <children>
+                        <PieChart fx:id="paymentChart" legendSide="TOP" stylesheets="@../css/pieChart.css" />
+                     </children>
+                     <padding>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </padding>
+                     <effect>
+                        <DropShadow color="#d3cfcf" height="12.1" radius="5.3025" width="11.11" />
+                     </effect>
+                  </HBox>
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets left="15.0" right="15.0" />
+         </padding>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" />
+   </padding>
+</VBox>

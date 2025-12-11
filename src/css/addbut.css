@@ -1,0 +1,21 @@
+.success-btn {
+    -fx-background-color: #28a745;
+    -fx-text-fill: white; /* تلوين النص */
+        -fx-padding: 10px 15px; /* padding محيط */
+    -fx-border-color: transparent;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 14px;
+    -fx-cursor: hand; /* مؤشر اليد عند التمرير */
+    -fx-margin-bottom: 20px; /* مسافة أسفل الزر */
+}
+
+.success-btn:hover {
+    -fx-background-color: #218838; /* لون أغمق عند التمرير */
+}
+
+.success-btn:pressed {
+    -fx-background-color: #1e7e34; /* لون أكثر قتامة عند الضغط */
+    -fx-scale-x: 0.98; /* تأثير الضغط */
+    -fx-scale-y: 0.98;
+}

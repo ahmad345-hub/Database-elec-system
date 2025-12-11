@@ -1,0 +1,80 @@
+create table admin(
+   "Admin ID" integer primary key,
+   "First Name" varchar(50) not null,
+   "Middle Name" varchar(50) not null,
+   "Last Name" varchar(50) not null,
+   "Password" varchar(50) not null,
+   "Email" varchar(50) not null,
+   "Phone Number" integer not null,
+   "Role" varchar(50) not null
+);
+
+create table person(
+   "ID" integer primary key,
+   "First Name" varchar(50) not null,
+   "Middle Name" varchar(50) not null,
+   "Last Name" varchar(50) not null,
+   "Address" varchar(50) not null,
+   "Phone Number" integer not null,
+   "Email" varchar(50) not null,
+   "Gender" varchar(50),
+   "Birth Date" date
+);
+
+create table subscription(
+   "Subscription ID" integer primary key,
+   "Registration Date" date not null,
+   "Subscription Type" varchar(50) not null,
+   "Subscription Status" varchar(20) not null,
+   "Location" varchar(30) not null,
+   "Person ID" integer,
+   "Tariff ID" integer
+);
+
+create table bill(
+   "Bill ID" integer primary key,
+   "Bill Date" date not null,
+   "Due Date" date not null,
+   "Total Amount" numeric not null,
+   "Remaining Debt" numeric,
+   "Units Consumed" numeric not null,
+   "Status" varchar(50) not null,
+   "Meter ID" integer
+);
+
+create table payment(
+   "Payment ID" integer primary key,
+   "Payment Date" date not null,
+   "Payment Method" String not null,
+   "Payment Amount" numeric not null,
+   "Paid Amount" numeric,
+   "Bill ID" integer
+);
+
+create table meters(
+   "Meter ID" integer primary key,
+   "Meter Type" varchar(30) not null,
+   "Meter Reading" numeric not null,
+   "Status" varchar(50) not null,
+   "Subscription ID" integer
+);
+
+create table tariffs(
+   "Tariff ID" integer primary key,
+   "Rate" numeric not null,
+   "Connection Type" varchar(50) not null
+);
+
+alter table subscription 
+add foreign key("Person ID") references person("ID") delete on cascade,
+add foreign key("Tariff ID") references tariffs("Tariff ID") delete on cascade;
+
+alter table bill
+add foreign key("Subscription ID") references subscription("Subscription ID") delete on cascade,
+add foreign key("Meter ID") references meters("Meter ID") delete on cascade;
+
+alter table payment
+add foreign key("Bill ID") references bill("Bill ID") delete on cascade;
+
+alter table meters
+add foreign key("Subscription ID") references subscription("Subscription ID") delete on cascade;

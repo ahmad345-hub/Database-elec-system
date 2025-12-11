@@ -1,0 +1,25 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Oct 20, 2024, 1:07:46 AM
+    Author     : star
+*/
+
+
+.btnSide{
+    -fx-background-color: #5f7787;
+    -fx-background-radius:4px;
+ 
+  
+}
+.btnSide:hover{
+    -fx-background-color: #0a97f5;
+}
+
+.add_btn{
+     -fx-background-color: #2ecc71;          
+}
+

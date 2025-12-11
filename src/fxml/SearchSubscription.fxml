@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SearchSubscriptionController">
+   <children>
+      <HBox>
+         <children>
+            <Label text="Search Subscription">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Label>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="5.0" top="15.0" />
+         </padding>
+      </HBox>
+      <HBox>
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Subscription ID:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="idTextField" prefHeight="26.0" prefWidth="150.0" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Person ID:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox />
+                  <ComboBox fx:id="personIDComboBox" prefHeight="26.0" prefWidth="162.0" />
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox layoutX="10.0" layoutY="70.0">
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Registration Date:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox />
+                  <DatePicker fx:id="regDatePicker" prefHeight="26.0" prefWidth="155.0" />
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Location:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="locTextField" prefHeight="26.0" prefWidth="190.0" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <HBox layoutX="10.0" layoutY="122.0" prefHeight="70.0" prefWidth="376.0">
+         <children>
+            <VBox HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Subscription Status:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <TextField fx:id="subStatusTextField" prefHeight="26.0" prefWidth="154.0" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="25.0" layoutY="15.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <HBox />
+                  <VBox>
+                     <children>
+                        <Label text="Tariff ID:">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Label>
+                        <HBox />
+                        <ComboBox fx:id="tariffIDComboBox" prefHeight="26.0" prefWidth="158.0" />
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+         </padding>
+      </HBox>
+      <FlowPane hgap="20.0" prefHeight="52.0" prefWidth="350.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#submit" styleClass="add_btn" stylesheets="@../../../../../css/style.css" text="Submit" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#cancel" styleClass="add_btn" stylesheets="@../../../../../css/style.css" text="Cancel" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Button>
+         </children>
+         <padding>
+            <Insets left="15.0" />
+         </padding>
+      </FlowPane>
+   </children>
+   <effect>
+      <DropShadow color="#0000007e" height="11.12" radius="5.06" width="11.12" />
+   </effect>
+</VBox>

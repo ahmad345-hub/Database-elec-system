@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="mainLayout" spacing="40.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PrintBillController">
+   <children>
+      <VBox spacing="10.0" style="-fx-background-color: white;">
+         <children>
+            <VBox>
+               <children>
+                  <HBox>
+                     <children>
+                        <Label text="Print Bill" textFill="#0a97f5">
+                           <font>
+                              <Font name="System Bold" size="27.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox>
+                     <children>
+                        <Separator style="-fx-background-color: #0a97f5;" HBox.hgrow="ALWAYS" />
+                     </children>
+                     <padding>
+                        <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox>
+               <children>
+                  <HBox>
+                     <children>
+                        <Label text="Bill ID:">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox>
+                     <padding>
+                        <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+                     </padding>
+                     <children>
+                        <ComboBox fx:id="billID" prefWidth="150.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <HBox>
+               <children>
+                  <Button fx:id="generate" mnemonicParsing="false" onAction="#addForm" prefHeight="29.0" prefWidth="168.0" styleClass="add_btn" stylesheets="@../css/style.css" text="Generate Bill" textFill="WHITE" />
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="83.0" prefWidth="500.0">
+               <padding>
+                  <Insets bottom="5.0" left="100.0" right="100.0" top="5.0" />
+               </padding>
+               <children>
+                  <VBox fx:id="mainLayout" minHeight="60.0" minWidth="300.0" style="-fx-background-radius: 20px; -fx-border-radius: 20px; -fx-border-color: lightblue;">
+                     <padding>
+                        <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+                     </padding></VBox>
+               </children>
+            </HBox>
+         </children>
+         <effect>
+            <DropShadow color="#0000007e" height="11.12" radius="5.06" width="11.12" />
+         </effect>
+      </VBox>
+   </children>
+</VBox>
